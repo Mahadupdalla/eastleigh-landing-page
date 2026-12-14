@@ -1,0 +1,73 @@
+.about {
+  background: var(--accent-bg);
+}
+
+/* Phone: "About" first, opening hours under it. */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+/* The header is sticky, so stop it covering a heading we jump to. */
+.anchor-target,
+#services,
+#contact {
+  scroll-margin-top: 5rem;
+}
+
+.about-points {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.about-points li {
+  margin-bottom: 0.25rem;
+}
+
+.hours-card {
+  /* lets the card shrink on very small phones instead of widening the page */
+  min-width: 0;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.hours-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.hours-table th,
+.hours-table td {
+  padding: 0.625rem 0;
+  border-top: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.hours-table th {
+  padding-right: 1rem;
+  font-weight: 600;
+}
+
+.hours-table tr:first-child th,
+.hours-table tr:first-child td {
+  border-top: 0;
+}
+
+/* Tablet and up: the two blocks sit next to each other. */
+@media (min-width: 640px) {
+  .about-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+@media (min-width: 1024px) {
+  .about-grid {
+    grid-template-columns: 3fr 2fr;
+    gap: 4rem;
+  }
+}
