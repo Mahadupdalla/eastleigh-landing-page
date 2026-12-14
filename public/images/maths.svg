@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <rect width="600" height="360" fill="#1d4e89"/>
+  <circle cx="470" cy="90" r="120" fill="#2a66ad"/>
+  <text x="60" y="210" font-family="Georgia, serif" font-size="150" fill="#ffffff">π</text>
+  <text x="220" y="170" font-family="Georgia, serif" font-size="64" fill="#ffffff">a² + b²</text>
+  <text x="220" y="250" font-family="Georgia, serif" font-size="64" fill="#f4c95d">= c²</text>
+</svg>

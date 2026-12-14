@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <rect width="600" height="360" fill="#5b3a8c"/>
+  <circle cx="90" cy="70" r="110" fill="#6f4aa6"/>
+  <!-- flask -->
+  <path d="M260 60 h80 v20 h-14 v80 l74 120 a16 16 0 0 1 -14 24 h-172 a16 16 0 0 1 -14 -24 l74 -120 v-80 h-14 z" fill="#ffffff"/>
+  <path d="M252 230 h96 l40 64 h-176 z" fill="#f4c95d"/>
+  <circle cx="290" cy="262" r="8" fill="#ffffff"/>
+  <circle cx="324" cy="278" r="5" fill="#ffffff"/>
+  <!-- atom -->
+  <ellipse cx="480" cy="130" rx="60" ry="22" fill="none" stroke="#ffffff" stroke-width="5"/>
+  <ellipse cx="480" cy="130" rx="60" ry="22" fill="none" stroke="#ffffff" stroke-width="5" transform="rotate(60 480 130)"/>
+  <ellipse cx="480" cy="130" rx="60" ry="22" fill="none" stroke="#ffffff" stroke-width="5" transform="rotate(120 480 130)"/>
+  <circle cx="480" cy="130" r="9" fill="#f4c95d"/>
+</svg>

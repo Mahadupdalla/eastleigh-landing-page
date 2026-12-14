@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <rect width="600" height="360" fill="#8a5a0a"/>
+  <circle cx="80" cy="310" r="130" fill="#a26c12"/>
+  <!-- exam paper -->
+  <rect x="190" y="40" width="220" height="280" rx="8" fill="#ffffff"/>
+  <rect x="216" y="76" width="120" height="14" rx="7" fill="#8a5a0a"/>
+  <rect x="216" y="120" width="168" height="10" rx="5" fill="#55606e"/>
+  <rect x="216" y="150" width="168" height="10" rx="5" fill="#55606e"/>
+  <rect x="216" y="180" width="120" height="10" rx="5" fill="#55606e"/>
+  <rect x="216" y="210" width="168" height="10" rx="5" fill="#55606e"/>
+  <!-- grade -->
+  <circle cx="400" cy="270" r="56" fill="#0f5c4d"/>
+  <text x="372" y="296" font-family="Georgia, serif" font-size="72" fill="#ffffff">A</text>
+</svg>

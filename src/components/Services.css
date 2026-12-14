@@ -1,0 +1,61 @@
+/* Phone: one card per row. */
+.service-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+
+.service-card {
+  /* a grid item may shrink below its content, so long words cannot widen the page */
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+/* The picture always fills the card's width and never more. */
+.service-card img {
+  width: 100%;
+}
+
+.service-body {
+  padding: 1rem;
+}
+
+.service-body p {
+  color: var(--muted);
+}
+
+/* Level and fee sit side by side, and wrap if the card is narrow. */
+.service-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  margin: 0;
+  font-size: 0.9375rem;
+}
+
+.service-meta strong {
+  color: var(--text);
+}
+
+/* Tablet: two cards per row. */
+@media (min-width: 640px) {
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+}
+
+/* Laptop: three cards per row. */
+@media (min-width: 1024px) {
+  .service-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+}
