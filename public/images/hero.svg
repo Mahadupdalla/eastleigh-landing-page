@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" rx="24" fill="#e6f2ee"/>
+  <!-- board -->
+  <rect x="110" y="70" width="580" height="300" rx="12" fill="#0f5c4d"/>
+  <rect x="110" y="70" width="580" height="300" rx="12" fill="none" stroke="#c9a15a" stroke-width="12"/>
+  <text x="160" y="170" font-family="Georgia, serif" font-size="56" fill="#ffffff">3x + 5 = 20</text>
+  <text x="160" y="250" font-family="Georgia, serif" font-size="56" fill="#ffffff">x = 5</text>
+  <path d="M470 300 l40 40 l90 -110" fill="none" stroke="#f4c95d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- desk -->
+  <rect x="60" y="470" width="680" height="28" rx="8" fill="#c9a15a"/>
+  <!-- books -->
+  <rect x="140" y="418" width="200" height="26" rx="4" fill="#b45309"/>
+  <rect x="155" y="392" width="180" height="26" rx="4" fill="#1d4e89"/>
+  <rect x="140" y="444" width="210" height="26" rx="4" fill="#0f5c4d"/>
+  <!-- open notebook -->
+  <path d="M440 470 v-50 q60 -22 110 0 q50 -22 110 0 v50 z" fill="#ffffff" stroke="#55606e" stroke-width="4"/>
+  <line x1="550" y1="420" x2="550" y2="470" stroke="#55606e" stroke-width="4"/>
+  <!-- pencil -->
+  <rect x="380" y="452" width="50" height="12" rx="3" fill="#f4c95d" transform="rotate(-20 380 452)"/>
+</svg>

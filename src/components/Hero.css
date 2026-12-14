@@ -1,0 +1,57 @@
+.hero {
+  padding: 2rem 0 2.5rem;
+  background: var(--accent-bg);
+}
+
+/* Phone: one column, text first and the picture under it. */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.hero-tag {
+  margin-bottom: 0.5rem;
+  color: var(--primary);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+}
+
+.hero-text {
+  max-width: 55ch;
+  color: var(--muted);
+  font-size: 1.0625rem;
+}
+
+/* Buttons stack on narrow phones and sit side by side when there is room. */
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .hero {
+    padding: 3rem 0;
+  }
+
+  /* Tablet: the picture does not need the full width any more. */
+  .hero-grid img {
+    max-width: 480px;
+  }
+}
+
+/* Laptop: text on the left, picture on the right. */
+@media (min-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+  }
+
+  .hero-grid img {
+    max-width: 100%;
+  }
+}

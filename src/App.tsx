@@ -1,4 +1,5 @@
 import Header from './components/Header'
+import Hero from './components/Hero'
 
 function App() {
   return (
@@ -8,9 +9,7 @@ function App() {
       </a>
       <Header />
       <main id="main">
-        <div className="container section">
-          <h1>Iftin Tutoring Centre</h1>
-        </div>
+        <Hero />
       </main>
     </div>
   )
