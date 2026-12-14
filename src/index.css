@@ -1,0 +1,150 @@
+/*
+  Mobile-first: every rule outside a media query is the phone layout.
+  The whole site uses only two breakpoints:
+    640px  (tablet)  and  1024px (laptop).
+*/
+
+:root {
+  --bg: #fbfaf7;
+  --surface: #ffffff;
+  --text: #1c2430;
+  --muted: #55606e;
+  --border: #dcd8cf;
+  --primary: #0f5c4d;
+  --on-primary: #ffffff;
+  --accent-bg: #e6f2ee;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* rem follows the reader's own font size setting */
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Images can shrink with their box, so they never push the page sideways. */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.125rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--primary);
+}
+
+/* A visible outline for people who use the keyboard. */
+:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Keeps content centred with a little side padding on every screen. */
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.section {
+  padding: 2.5rem 0;
+}
+
+.section-intro {
+  color: var(--muted);
+  /* ch is about one character wide: keeps lines a readable length */
+  max-width: 60ch;
+}
+
+/* Links that look like buttons. 44px tall so a thumb can hit them. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.5rem 1.25rem;
+  border: 2px solid var(--primary);
+  border-radius: 8px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button-outline {
+  background: transparent;
+  color: var(--primary);
+}
+
+/* Hidden until a keyboard user tabs to it. */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 10;
+  padding: 0.5rem 1rem;
+  background: var(--surface);
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding: 0 1.5rem;
+  }
+
+  .section {
+    padding: 3.5rem 0;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 3rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+  }
+}
