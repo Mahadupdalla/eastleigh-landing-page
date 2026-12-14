@@ -13,6 +13,25 @@
   --primary: #0f5c4d;
   --on-primary: #ffffff;
   --accent-bg: #e6f2ee;
+  /* tells the browser both themes exist, so scrollbars and form controls match */
+  color-scheme: light dark;
+}
+
+/*
+  Dark mode: used when the reader's phone or computer is set to dark.
+  Only the colour variables change; every component reads them.
+*/
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #10161d;
+    --surface: #18212b;
+    --text: #e8edf2;
+    --muted: #a9b4c0;
+    --border: #2e3a47;
+    --primary: #5fd0b5;
+    --on-primary: #0b1f1a;
+    --accent-bg: #14231f;
+  }
 }
 
 * {
